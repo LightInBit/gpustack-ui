@@ -11,6 +11,11 @@ process.env.VERSION = JSON.stringify(versionInfo);
 
 const env = process.env.NODE_ENV;
 const isProduction = env === 'production';
+// Umi loads PORT from .env before evaluating the development config.
+if (env === 'development' && process.env.UI_PORT) {
+  process.env.PORT = process.env.UI_PORT;
+}
+
 // Umi defaults esbuild transpilation and minification to es2015, which rejects
 // ES2020 syntax such as BigInt literals. Match Umi's Chrome 80 browser target.
 const esbuildTarget = ['chrome80', 'es2020'];
