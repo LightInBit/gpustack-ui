@@ -124,7 +124,7 @@ export default function AccessLayout({
           <Flex justify="center" style={{ marginBottom: 32 }}>
             <img
               src={logoUrl || DefaultLogo}
-              alt="GPUStack"
+              alt="Token Origin"
               style={{ height: 36, maxWidth: '100%', objectFit: 'contain' }}
             />
           </Flex>

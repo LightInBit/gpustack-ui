@@ -8,6 +8,7 @@ const proxyTableList = [
   'proxy',
   'update',
   'grafana',
+  'help',
   // backend-served static assets (e.g. cache-provider catalog icons under
   // /static/catalog_icons); without this the dev server 404s them
   'static'

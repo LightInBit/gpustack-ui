@@ -1,3 +1,5 @@
+import { brandMessages } from '../utils/branding';
+
 /**
  * @description The directory name used in require.context must match the language configuration names defined in lang-config-map.ts.
  * @example Directories like 'en-US' or 'zh-CN' should correspond exactly to the configuration names in lang-config-map.ts.
@@ -16,4 +18,4 @@ requireContext.keys().forEach((fileName: any) => {
   };
 });
 
-export default languageConfig;
+export default brandMessages('en-US', languageConfig);

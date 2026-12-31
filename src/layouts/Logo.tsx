@@ -8,7 +8,7 @@ const LogoIcon: React.FC = () => {
   return (
     <img
       src={sidebarLogo}
-      alt="logo"
+      alt="Token Origin"
       className={
         sidebarLogo === GpustackLogo
           ? 'sider-brand-logo sider-brand-logo-full sider-brand-logo-padded'
@@ -24,7 +24,7 @@ const SLogoIcon: React.FC = () => {
   return (
     <img
       src={miniLogo}
-      alt="logo"
+      alt="Token Origin"
       className="sider-brand-logo sider-brand-logo-mini"
     />
   );

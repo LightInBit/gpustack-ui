@@ -1,4 +1,5 @@
 import { ensurePluginLocale } from '@/plugins/locale-merger';
+import { brandMessages } from '@/utils/branding';
 import { getLocale } from '@umijs/max';
 import defaultMessages from './en-US';
 import { registerMessages } from './registry';
@@ -52,7 +53,10 @@ const ensureHostMessages = async (locale: string) => {
     registerMessages(
       'host',
       locale,
-      Object.assign({}, ...modules.map((module: any) => module.default))
+      brandMessages(
+        locale,
+        Object.assign({}, ...modules.map((module: any) => module.default))
+      )
     );
     loaded.add(locale);
     return true;

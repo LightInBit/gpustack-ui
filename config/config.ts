@@ -100,7 +100,7 @@ export default defineConfig({
   antd: {
     style: 'less'
   },
-  title: 'GPUStack',
+  title: '乾元 · Token Origin',
   hash: true,
   access: {},
   model: {},
