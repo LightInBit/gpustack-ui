@@ -164,6 +164,7 @@ const baseRoutes = [
         selectedIcon: 'icon-connection',
         defaultIcon: 'icon-connection',
         access: 'canSeeOrgAdmin',
+        hideInMenu: true,
         component: './gateway/mcp'
       },
       {
@@ -174,6 +175,7 @@ const baseRoutes = [
         selectedIcon: 'icon-cube',
         defaultIcon: 'icon-cube',
         access: 'canSeeOrgAdmin',
+        hideInMenu: true,
         component: './gateway/plugins'
       }
     ]
@@ -476,11 +478,7 @@ const baseRoutes = [
         icon: 'icon-billing-outlined',
         selectedIcon: 'icon-billing-filled',
         defaultIcon: 'icon-billing-outlined',
-        hideInMenu: process.env.ENABLE_ENTERPRISE === 'true',
-        // OSS exposes the menu as a teaser for the enterprise billing
-        // module. The page itself just renders an upsell notice — the real
-        // billing UI lives in the enterprise plugin and shadows this route
-        // via `routes.extensions.ts`.
+        hideInMenu: true,
         component: './billing'
       }
     ]
@@ -504,11 +502,8 @@ const baseRoutes = [
         icon: 'icon-org-outlined',
         selectedIcon: 'icon-org-filled',
         defaultIcon: 'icon-org-outlined',
-        // OSS exposes the menu to platform admins as a teaser for the
-        // enterprise multi-tenancy module. The page itself just renders
-        // an upsell notice — the real CRUD UI lives in the enterprise
-        // plugin and shadows this route via `routes.extensions.ts`.
         access: 'canSeeAdmin',
+        hideInMenu: true,
         component: './organizations'
       },
       {
