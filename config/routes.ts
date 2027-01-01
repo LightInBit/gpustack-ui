@@ -277,6 +277,7 @@ const baseRoutes = [
         selectedIcon: 'icon-kvcache-filled',
         defaultIcon: 'icon-kvcache-outlined',
         access: 'canSeeOrgAdmin',
+        hideInMenu: true,
         component: './kv-cache/index'
       },
       {
